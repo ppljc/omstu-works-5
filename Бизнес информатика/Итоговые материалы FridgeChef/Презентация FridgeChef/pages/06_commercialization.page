@@ -1,0 +1,393 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: decor_top_6
+  elementType: shape
+  bounds:
+  - 835
+  - -65
+  - 210
+  - 145
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $pale
+- elementId: decor_bottom_6
+  elementType: shape
+  bounds:
+  - -105
+  - 455
+  - 275
+  - 150
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $pale
+- elementId: accent_6
+  elementType: shape
+  bounds:
+  - 48
+  - 27
+  - 34
+  - 5
+  shapeName: rect
+  fill:
+    type: solid
+    color: $green
+- elementId: title_6
+  elementType: text
+  bounds:
+  - 48
+  - 38
+  - 820
+  - 45
+  content:
+    text: Коммерциализация и масштабирование
+    fontSize: 28
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: subtitle_6
+  elementType: text
+  bounds:
+  - 49
+  - 78
+  - 820
+  - 24
+  content:
+    text: Доходы подключаются по мере подтверждения пользовательской ценности
+    fontSize: 12
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: page_6
+  elementType: text
+  bounds:
+  - 891
+  - 505
+  - 35
+  - 18
+  content:
+    text: '06'
+    fontSize: 10
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - right
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: commercial_big
+  elementType: text
+  bounds:
+  - 52
+  - 125
+  - 330
+  - 112
+  content:
+    text: 'Сначала —
+
+      полезная
+
+      бесплатная версия'
+    fontSize: 30
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: commercial_body
+  elementType: text
+  bounds:
+  - 54
+  - 259
+  - 320
+  - 100
+  content:
+    text: Она формирует привычку и аудиторию. Расширенные функции и партнёрская монетизация добавляются постепенно, без агрессивной
+      монетизации на старте.
+    fontSize: 16
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.3
+    wrap: true
+- elementId: commercial_icon
+  elementType: icon
+  bounds:
+  - 56
+  - 395
+  - 40
+  - 40
+  iconName: fas:users
+  fill:
+    type: solid
+    color: $green
+- elementId: commercial_caption
+  elementType: text
+  bounds:
+  - 110
+  - 392
+  - 270
+  - 56
+  content:
+    text: 'Сетевой эффект создают
+
+      контент, отзывы и рекомендации'
+    fontSize: 14
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: true
+- elementId: commercial_divider
+  elementType: line
+  bounds:
+  - 410
+  - 126
+  - 1
+  - 330
+  viewBox:
+  - 1
+  - 330
+  points: 0,0 0,330
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: comm_num_0
+  elementType: text
+  bounds:
+  - 445
+  - 124
+  - 52
+  - 42
+  content:
+    text: '01'
+    fontSize: 30
+    color: $green
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: comm_ttl_0
+  elementType: text
+  bounds:
+  - 513
+  - 124
+  - 355
+  - 29
+  content:
+    text: MVP и бесплатная база
+    fontSize: 20
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: comm_list_0
+  elementType: text
+  bounds:
+  - 513
+  - 159
+  - 365
+  - 55
+  content:
+    text: <p style="margin-top:3px">• Учёт продуктов и рецепты</p><p style="margin-top:3px">• Сроки годности и список покупок</p>
+    fontSize: 14
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: true
+- elementId: comm_line_0
+  elementType: line
+  bounds:
+  - 445
+  - 220
+  - 425
+  - 1
+  viewBox:
+  - 425
+  - 1
+  points: 0,0 425,0
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: comm_num_1
+  elementType: text
+  bounds:
+  - 445
+  - 237
+  - 52
+  - 42
+  content:
+    text: '02'
+    fontSize: 30
+    color: $green
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: comm_ttl_1
+  elementType: text
+  bounds:
+  - 513
+  - 237
+  - 355
+  - 29
+  content:
+    text: Premium и контент
+    fontSize: 20
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: comm_list_1
+  elementType: text
+  bounds:
+  - 513
+  - 272
+  - 365
+  - 55
+  content:
+    text: <p style="margin-top:3px">• 299 ₽/мес., меню и аналитика</p><p style="margin-top:3px">• Подборки от специалистов</p>
+    fontSize: 14
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: true
+- elementId: comm_line_1
+  elementType: line
+  bounds:
+  - 445
+  - 333
+  - 425
+  - 1
+  viewBox:
+  - 425
+  - 1
+  points: 0,0 425,0
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: comm_num_2
+  elementType: text
+  bounds:
+  - 445
+  - 350
+  - 52
+  - 42
+  content:
+    text: '03'
+    fontSize: 30
+    color: $green
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: comm_ttl_2
+  elementType: text
+  bounds:
+  - 513
+  - 350
+  - 355
+  - 29
+  content:
+    text: Партнёрская экосистема
+    fontSize: 20
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: comm_list_2
+  elementType: text
+  bounds:
+  - 513
+  - 385
+  - 365
+  - 55
+  content:
+    text: <p style="margin-top:3px">• Доставка и комиссии с заказов</p><p style="margin-top:3px">• Маркированные интеграции
+      брендов</p>
+    fontSize: 14
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: true
+- elementId: scale_text
+  elementType: text
+  bounds:
+  - 448
+  - 474
+  - 445
+  - 35
+  content:
+    text: 'Далее: семейные аккаунты • персональные программы • white-label для ритейла'
+    fontSize: 12
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: true

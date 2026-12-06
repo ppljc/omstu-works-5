@@ -1,0 +1,230 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: decor_top_4
+  elementType: shape
+  bounds:
+  - 835
+  - -65
+  - 210
+  - 145
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $pale
+- elementId: decor_bottom_4
+  elementType: shape
+  bounds:
+  - -105
+  - 455
+  - 275
+  - 150
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $pale
+- elementId: accent_4
+  elementType: shape
+  bounds:
+  - 48
+  - 27
+  - 34
+  - 5
+  shapeName: rect
+  fill:
+    type: solid
+    color: $green
+- elementId: title_4
+  elementType: text
+  bounds:
+  - 48
+  - 38
+  - 820
+  - 45
+  content:
+    text: Бизнес-модель Freemium
+    fontSize: 28
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: subtitle_4
+  elementType: text
+  bounds:
+  - 49
+  - 78
+  - 820
+  - 24
+  content:
+    text: B2C-подписка дополняется партнёрскими комиссиями и маркированными интеграциями
+    fontSize: 12
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: page_4
+  elementType: text
+  bounds:
+  - 891
+  - 505
+  - 35
+  - 18
+  content:
+    text: '04'
+    fontSize: 10
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - right
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: business_canvas
+  elementType: table
+  bounds:
+  - 34
+  - 102
+  - 892
+  - 385
+  columnWidths:
+  - 0.19
+  - 0.18
+  - 0.24
+  - 0.18
+  - 0.21
+  rowHeights:
+  - 0.43
+  - 0.32
+  - 0.25
+  rows:
+  - - text: <p><strong>Ключевые партнёры</strong></p><p style="margin-top:2px">• Магазины приложений и платежи</p><p style="margin-top:2px">•
+        Нутрициологи и шеф-повары</p><p style="margin-top:2px">• Облачные и ML-сервисы</p>
+      fontSize: 10.5
+      fontFamily: Arial
+      color: $text
+      lineHeight: 1.05
+      align:
+      - left
+      - top
+      rowSpan: 2
+    - text: <p><strong>Деятельность</strong></p><p style="margin-top:2px">• Разработка и поддержка</p><p style="margin-top:2px">•
+        База рецептов и модерация</p><p style="margin-top:2px">• Маркетинг и партнёрства</p>
+      fontSize: 10.5
+      fontFamily: Arial
+      color: $text
+      lineHeight: 1.05
+      align:
+      - left
+      - top
+    - text: <p><strong>Ценностное предложение</strong></p><p style="margin-top:2px">• Рецепты по имеющимся продуктам</p><p
+        style="margin-top:2px">• Сроки годности и запасы</p><p style="margin-top:2px">• Меню и автосписок покупок</p><p style="margin-top:2px">•
+        Экономия времени и денег</p>
+      fontSize: 10.5
+      fontFamily: Arial
+      color: $text
+      lineHeight: 1.05
+      align:
+      - left
+      - top
+      fill:
+        type: solid
+        color: $greenPale
+      rowSpan: 2
+    - text: <p><strong>Отношения с клиентами</strong></p><p style="margin-top:2px">• Self-service и автоматизация</p><p style="margin-top:2px">•
+        Персональные рекомендации</p><p style="margin-top:2px">• Отзывы и сообщество</p>
+      fontSize: 10.5
+      fontFamily: Arial
+      color: $text
+      lineHeight: 1.05
+      align:
+      - left
+      - top
+    - text: '<p><strong>Сегменты</strong></p><p style="margin-top:2px">• Занятые горожане</p><p style="margin-top:2px">• Семьи
+        и студенты</p><p style="margin-top:2px">• Сторонники ЗОЖ</p><p style="margin-top:2px">• B2B: доставка и бренды</p>'
+      fontSize: 10.5
+      fontFamily: Arial
+      color: $text
+      lineHeight: 1.05
+      align:
+      - left
+      - top
+      rowSpan: 2
+  - - text: <p><strong>Ресурсы</strong></p><p style="margin-top:2px">• Приложение и алгоритмы</p><p style="margin-top:2px">•
+        База рецептов и продуктов</p><p style="margin-top:2px">• Команда и контент</p>
+      fontSize: 10.5
+      fontFamily: Arial
+      color: $text
+      lineHeight: 1.05
+      align:
+      - left
+      - top
+    - text: <p><strong>Каналы</strong></p><p style="margin-top:2px">• Соцсети и фуд-блогеры</p><p style="margin-top:2px">•
+        RuStore и сайт</p><p style="margin-top:2px">• Push и реферальная программа</p>
+      fontSize: 10.5
+      fontFamily: Arial
+      color: $text
+      lineHeight: 1.05
+      align:
+      - left
+      - top
+  - - text: <p><strong>Структура издержек</strong></p><p style="margin-top:2px">• Разработка и ML-вычисления</p><p style="margin-top:2px">•
+        Контент, маркетинг и поддержка</p><p style="margin-top:2px">• Комиссии платформ</p>
+      fontSize: 10.5
+      fontFamily: Arial
+      color: $text
+      lineHeight: 1.05
+      align:
+      - left
+      - top
+      colSpan: 2
+    - text: <p><strong>Потоки доходов</strong></p><p style="margin-top:2px">• Premium — 299 ₽/мес.</p><p style="margin-top:2px">•
+        Тематические подборки</p><p style="margin-top:2px">• Комиссии партнёров и реклама</p>
+      fontSize: 10.5
+      fontFamily: Arial
+      color: $text
+      lineHeight: 1.05
+      align:
+      - left
+      - top
+      fill:
+        type: solid
+        color: $pale
+      colSpan: 3
+  style:
+    cellStyle:
+      border:
+        style: solid
+        width: 0.8
+        color: $line
+      fill:
+        type: solid
+        color: $white
+- elementId: business_note
+  elementType: text
+  bounds:
+  - 54
+  - 496
+  - 840
+  - 23
+  content:
+    text: 'Последовательность: бесплатная аудитория → Premium → B2B-монетизация после накопления активной базы'
+    fontSize: 12
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false

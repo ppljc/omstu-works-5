@@ -1,0 +1,650 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: decor_top_9
+  elementType: shape
+  bounds:
+  - 835
+  - -65
+  - 210
+  - 145
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $pale
+- elementId: decor_bottom_9
+  elementType: shape
+  bounds:
+  - -105
+  - 455
+  - 275
+  - 150
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $pale
+- elementId: accent_9
+  elementType: shape
+  bounds:
+  - 48
+  - 27
+  - 34
+  - 5
+  shapeName: rect
+  fill:
+    type: solid
+    color: $green
+- elementId: title_9
+  elementType: text
+  bounds:
+  - 48
+  - 38
+  - 820
+  - 45
+  content:
+    text: Дорожная карта и целевые показатели
+    fontSize: 28
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: subtitle_9
+  elementType: text
+  bounds:
+  - 49
+  - 78
+  - 820
+  - 24
+  content:
+    text: 'Главная цель: MRR ≥ 74 750 ₽ к 31 декабря 2027 года'
+    fontSize: 12
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: page_9
+  elementType: text
+  bounds:
+  - 891
+  - 505
+  - 35
+  - 18
+  content:
+    text: 09
+    fontSize: 10
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - right
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: road_axis
+  elementType: line
+  bounds:
+  - 82
+  - 146
+  - 790
+  - 1
+  viewBox:
+  - 790
+  - 1
+  points: 0,0 790,0
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: $mid
+- elementId: road_dot_0
+  elementType: shape
+  bounds:
+  - 82
+  - 137
+  - 18
+  - 18
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $blue
+- elementId: road_date_0
+  elementType: text
+  bounds:
+  - 80
+  - 104
+  - 185
+  - 25
+  content:
+    text: 01–06.2027
+    fontSize: 13
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: road_ttl_0
+  elementType: text
+  bounds:
+  - 80
+  - 172
+  - 185
+  - 28
+  content:
+    text: Продукт и защита
+    fontSize: 17
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: road_list_0
+  elementType: text
+  bounds:
+  - 80
+  - 207
+  - 180
+  - 105
+  content:
+    text: <p style="margin-top:5px">• MVP и базовый цикл</p><p style="margin-top:5px">• Система защиты данных</p><p style="margin-top:5px">•
+      Первые 500 рецептов</p>
+    fontSize: 12.5
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: true
+- elementId: road_dot_1
+  elementType: shape
+  bounds:
+  - 294
+  - 137
+  - 18
+  - 18
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $blue
+- elementId: road_date_1
+  elementType: text
+  bounds:
+  - 292
+  - 104
+  - 185
+  - 25
+  content:
+    text: 07–09.2027
+    fontSize: 13
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: road_ttl_1
+  elementType: text
+  bounds:
+  - 292
+  - 172
+  - 185
+  - 28
+  content:
+    text: Контент и поддержка
+    fontSize: 17
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: road_list_1
+  elementType: text
+  bounds:
+  - 292
+  - 207
+  - 180
+  - 105
+  content:
+    text: <p style="margin-top:5px">• 1 000 рецептов</p><p style="margin-top:5px">• Продвижение и блогеры</p><p style="margin-top:5px">•
+      ≥ 90% без повторного контакта</p>
+    fontSize: 12.5
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: true
+- elementId: road_dot_2
+  elementType: shape
+  bounds:
+  - 506
+  - 137
+  - 18
+  - 18
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $blue
+- elementId: road_date_2
+  elementType: text
+  bounds:
+  - 504
+  - 104
+  - 185
+  - 25
+  content:
+    text: 08–11.2027
+    fontSize: 13
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: road_ttl_2
+  elementType: text
+  bounds:
+  - 504
+  - 172
+  - 185
+  - 28
+  content:
+    text: Монетизация
+    fontSize: 17
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: road_list_2
+  elementType: text
+  bounds:
+  - 504
+  - 207
+  - 180
+  - 105
+  content:
+    text: <p style="margin-top:5px">• 250 Premium к 30.11</p><p style="margin-top:5px">• Две интеграции доставки</p><p style="margin-top:5px">•
+      Пробный и семейный тарифы</p>
+    fontSize: 12.5
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: true
+- elementId: road_dot_3
+  elementType: shape
+  bounds:
+  - 718
+  - 137
+  - 18
+  - 18
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $green
+- elementId: road_date_3
+  elementType: text
+  bounds:
+  - 716
+  - 104
+  - 185
+  - 25
+  content:
+    text: 09–12.2027
+    fontSize: 13
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: road_ttl_3
+  elementType: text
+  bounds:
+  - 716
+  - 172
+  - 185
+  - 28
+  content:
+    text: Аудитория и MRR
+    fontSize: 17
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: road_list_3
+  elementType: text
+  bounds:
+  - 716
+  - 207
+  - 180
+  - 105
+  content:
+    text: <p style="margin-top:5px">• 5 000 MAU к 31.12</p><p style="margin-top:5px">• Реферальная программа</p><p style="margin-top:5px">•
+      MRR ≥ 74 750 ₽</p>
+    fontSize: 12.5
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: true
+- elementId: kpi_line
+  elementType: line
+  bounds:
+  - 52
+  - 342
+  - 850
+  - 1
+  viewBox:
+  - 850
+  - 1
+  points: 0,0 850,0
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: kpi_val_0
+  elementType: text
+  bounds:
+  - 48
+  - 371
+  - 160
+  - 43
+  content:
+    text: 5 000
+    fontSize: 27
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: kpi_label_0
+  elementType: text
+  bounds:
+  - 48
+  - 416
+  - 160
+  - 23
+  content:
+    text: MAU
+    fontSize: 12
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: kpi_sep_0
+  elementType: line
+  bounds:
+  - 214
+  - 377
+  - 1
+  - 58
+  viewBox:
+  - 1
+  - 58
+  points: 0,0 0,58
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: kpi_val_1
+  elementType: text
+  bounds:
+  - 222
+  - 371
+  - 160
+  - 43
+  content:
+    text: '250'
+    fontSize: 27
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: kpi_label_1
+  elementType: text
+  bounds:
+  - 222
+  - 416
+  - 160
+  - 23
+  content:
+    text: Premium
+    fontSize: 12
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: kpi_sep_1
+  elementType: line
+  bounds:
+  - 388
+  - 377
+  - 1
+  - 58
+  viewBox:
+  - 1
+  - 58
+  points: 0,0 0,58
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: kpi_val_2
+  elementType: text
+  bounds:
+  - 396
+  - 371
+  - 160
+  - 43
+  content:
+    text: 74 750 ₽
+    fontSize: 24
+    color: $green
+    fontFamily: Arial
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: kpi_label_2
+  elementType: text
+  bounds:
+  - 396
+  - 416
+  - 160
+  - 23
+  content:
+    text: MRR
+    fontSize: 12
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: kpi_sep_2
+  elementType: line
+  bounds:
+  - 562
+  - 377
+  - 1
+  - 58
+  viewBox:
+  - 1
+  - 58
+  points: 0,0 0,58
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: kpi_val_3
+  elementType: text
+  bounds:
+  - 570
+  - 371
+  - 160
+  - 43
+  content:
+    text: ≥ 30%
+    fontSize: 27
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: kpi_label_3
+  elementType: text
+  bounds:
+  - 570
+  - 416
+  - 160
+  - 23
+  content:
+    text: Retention 30
+    fontSize: 12
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: kpi_sep_3
+  elementType: line
+  bounds:
+  - 736
+  - 377
+  - 1
+  - 58
+  viewBox:
+  - 1
+  - 58
+  points: 0,0 0,58
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: kpi_val_4
+  elementType: text
+  bounds:
+  - 744
+  - 371
+  - 160
+  - 43
+  content:
+    text: ≤ 250 ₽
+    fontSize: 27
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: kpi_label_4
+  elementType: text
+  bounds:
+  - 744
+  - 416
+  - 160
+  - 23
+  content:
+    text: CAC
+    fontSize: 12
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: kpi_note
+  elementType: text
+  bounds:
+  - 54
+  - 470
+  - 840
+  - 28
+  content:
+    text: Конверсия в Premium ≥ 5% • оценка рекомендаций ≥ 4,5/5 • SUS ≥ 80 • поддержка без повторного контакта ≥ 90%
+    fontSize: 12
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - center
+    - middle
+    lineHeight: 1.15
+    wrap: false

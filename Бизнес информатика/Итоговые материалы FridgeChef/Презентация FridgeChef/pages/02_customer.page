@@ -1,0 +1,373 @@
+pageType: content
+background:
+  type: solid
+  color: $bg
+elements:
+- elementId: decor_top_2
+  elementType: shape
+  bounds:
+  - 835
+  - -65
+  - 210
+  - 145
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $pale
+- elementId: decor_bottom_2
+  elementType: shape
+  bounds:
+  - -105
+  - 455
+  - 275
+  - 150
+  shapeName: ellipse
+  fill:
+    type: solid
+    color: $pale
+- elementId: accent_2
+  elementType: shape
+  bounds:
+  - 48
+  - 27
+  - 34
+  - 5
+  shapeName: rect
+  fill:
+    type: solid
+    color: $green
+- elementId: title_2
+  elementType: text
+  bounds:
+  - 48
+  - 38
+  - 820
+  - 45
+  content:
+    text: Пользователь и его задачи
+    fontSize: 28
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: subtitle_2
+  elementType: text
+  bounds:
+  - 49
+  - 78
+  - 820
+  - 24
+  content:
+    text: 'Профиль сформирован в ПЗ1: занятые пользователи, семьи, студенты и начинающие кулинары'
+    fontSize: 12
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: page_2
+  elementType: text
+  bounds:
+  - 891
+  - 505
+  - 35
+  - 18
+  content:
+    text: '02'
+    fontSize: 10
+    color: $muted
+    fontFamily: Arial
+    bold: false
+    align:
+    - right
+    - middle
+    lineHeight: 1.15
+    wrap: false
+- elementId: problem_label
+  elementType: text
+  bounds:
+  - 52
+  - 123
+  - 290
+  - 22
+  content:
+    text: ЕЖЕДНЕВНЫЙ ВОПРОС
+    fontSize: 11
+    color: $green
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: problem_big
+  elementType: text
+  bounds:
+  - 50
+  - 153
+  - 325
+  - 118
+  content:
+    text: 'Что
+
+      приготовить?'
+    fontSize: 36
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.08
+    wrap: true
+- elementId: problem_body
+  elementType: text
+  bounds:
+  - 52
+  - 284
+  - 300
+  - 98
+  content:
+    text: Решение должно быть быстрым, понятным и учитывать реальные продукты дома — без длительного поиска по каталогам.
+    fontSize: 17
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.3
+    wrap: true
+- elementId: problem_icon
+  elementType: icon
+  bounds:
+  - 56
+  - 409
+  - 42
+  - 42
+  iconName: fas:clock
+  fill:
+    type: solid
+    color: $blue
+- elementId: problem_outcome
+  elementType: text
+  bounds:
+  - 112
+  - 404
+  - 255
+  - 60
+  content:
+    text: 'Ключевой мотив:
+
+      экономия времени и денег'
+    fontSize: 16
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: true
+- elementId: profile_divider
+  elementType: line
+  bounds:
+  - 391
+  - 126
+  - 1
+  - 330
+  viewBox:
+  - 1
+  - 330
+  points: 0,0 0,330
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: jobs_icon
+  elementType: icon
+  bounds:
+  - 424
+  - 127
+  - 27
+  - 27
+  iconName: fas:list-check
+  fill:
+    type: solid
+    color: $blue
+- elementId: jobs_title
+  elementType: text
+  bounds:
+  - 465
+  - 124
+  - 170
+  - 28
+  content:
+    text: Задачи
+    fontSize: 21
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: jobs_list
+  elementType: text
+  bounds:
+  - 465
+  - 157
+  - 425
+  - 82
+  content:
+    text: <p style="margin-top:4px">• Решить, что приготовить</p><p style="margin-top:4px">• Проверить запасы дома</p><p style="margin-top:4px">•
+      Составить меню и список покупок</p><p style="margin-top:4px">• Быстро приготовить блюдо</p>
+    fontSize: 14
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: true
+- elementId: profile_line1
+  elementType: line
+  bounds:
+  - 424
+  - 245
+  - 460
+  - 1
+  viewBox:
+  - 460
+  - 1
+  points: 0,0 460,0
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: pains_icon
+  elementType: icon
+  bounds:
+  - 424
+  - 263
+  - 27
+  - 27
+  iconName: fas:triangle-exclamation
+  fill:
+    type: solid
+    color: $blue
+- elementId: pains_title
+  elementType: text
+  bounds:
+  - 465
+  - 258
+  - 170
+  - 28
+  content:
+    text: Проблемы
+    fontSize: 21
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: pains_list
+  elementType: text
+  bounds:
+  - 465
+  - 292
+  - 425
+  - 68
+  content:
+    text: <p style="margin-top:4px">• Нет времени и кулинарного опыта</p><p style="margin-top:4px">• Продукты забываются и
+      портятся</p><p style="margin-top:4px">• Нет системы планирования</p><p style="margin-top:4px">• Лишние и дублирующие
+      покупки</p>
+    fontSize: 14
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.1
+    wrap: true
+- elementId: profile_line2
+  elementType: line
+  bounds:
+  - 424
+  - 370
+  - 460
+  - 1
+  viewBox:
+  - 460
+  - 1
+  points: 0,0 460,0
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: $line
+- elementId: gains_icon
+  elementType: icon
+  bounds:
+  - 424
+  - 389
+  - 27
+  - 27
+  iconName: fas:arrow-trend-up
+  fill:
+    type: solid
+    color: $green
+- elementId: gains_title
+  elementType: text
+  bounds:
+  - 465
+  - 384
+  - 170
+  - 28
+  content:
+    text: Выгоды
+    fontSize: 21
+    color: $navy
+    fontFamily: Arial
+    bold: true
+    align:
+    - left
+    - top
+    lineHeight: 1.15
+    wrap: false
+- elementId: gains_list
+  elementType: text
+  bounds:
+  - 465
+  - 419
+  - 430
+  - 60
+  content:
+    text: 'Мгновенные рецепты  •  напоминания о сроках
+
+      готовые меню  •  автосписок  •  пошаговая готовка'
+    fontSize: 14
+    color: $text
+    fontFamily: Arial
+    bold: false
+    align:
+    - left
+    - top
+    lineHeight: 1.3
+    wrap: true

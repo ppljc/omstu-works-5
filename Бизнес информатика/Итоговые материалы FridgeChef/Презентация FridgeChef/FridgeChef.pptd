@@ -1,0 +1,48 @@
+version: v2
+title: FridgeChef — ценностное предложение и план развития
+size:
+- 960
+- 540
+theme:
+  colors:
+    navy: '#1F4E79'
+    blue: '#4472C4'
+    mid: '#8EAADB'
+    pale: '#DCE6F5'
+    bg: '#F7F9FC'
+    text: '#263445'
+    muted: '#5B677A'
+    green: '#70AD47'
+    greenPale: '#E9F3E4'
+    white: '#FFFFFF'
+    line: '#B7C7DC'
+    light: '#EDF2F8'
+    orange: '#C55A11'
+    gray: '#8A94A6'
+  textStyles:
+    title:
+      fontSize: 28
+      fontFamily: Arial
+      color: $navy
+      bold: true
+    body:
+      fontSize: 16
+      fontFamily: Arial
+      color: $text
+      lineHeight: 1.25
+    caption:
+      fontSize: 11
+      fontFamily: Arial
+      color: $muted
+pages:
+- pages/01_cover.page
+- pages/02_customer.page
+- pages/03_value.page
+- pages/04_business_model.page
+- pages/05_competitors.page
+- pages/06_commercialization.page
+- pages/07_pest.page
+- pages/08_swot.page
+- pages/09_roadmap.page
+- pages/10_goals.page
+- pages/11_final.page
