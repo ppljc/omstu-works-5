@@ -5,12 +5,13 @@ import CarForm from './components/CarForm.jsx';
 import ServiceHistory from './components/ServiceHistory.jsx';
 import ExpensesChart from './components/ExpensesChart.jsx';
 import CarPhotos from './components/CarPhotos.jsx';
-import { STATUS_LABELS, DRIVETRAIN_LABELS, FUEL_LABELS } from './components/CarForm.jsx';
+import { STATUS_LABELS, DRIVETRAIN_LABELS, FUEL_LABELS, TYPE_LABELS } from './components/CarForm.jsx';
 
 export default function App() {
   const [cars, setCars] = useState([]);
   const [search, setSearch] = useState('');
   const [status, setStatus] = useState('');
+  const [type, setType] = useState('');
   const [selectedId, setSelectedId] = useState(null);
   const [services, setServices] = useState([]);
   const [showForm, setShowForm] = useState(false);
@@ -25,11 +26,11 @@ export default function App() {
 
   const loadCars = useCallback(async () => {
     try {
-      setCars(await api.getCars({ search, status }));
+      setCars(await api.getCars({ search, status, type }));
     } catch (err) {
       setError(err.message);
     }
-  }, [search, status]);
+  }, [search, status, type]);
 
   const loadServices = useCallback(async () => {
     if (!selectedId) return;
@@ -105,6 +106,12 @@ export default function App() {
                 <option key={value} value={value}>{label}</option>
               ))}
             </select>
+            <select value={type} onChange={(e) => setType(e.target.value)}>
+              <option value="">Все типы ТС</option>
+              {Object.entries(TYPE_LABELS).map(([value, label]) => (
+                <option key={value} value={value}>{label}</option>
+              ))}
+            </select>
             <button
               className="primary"
               onClick={() => { setEditing(null); setShowForm(!showForm); }}
@@ -140,20 +147,30 @@ export default function App() {
                 </div>
               </div>
               <dl className="props">
-                <div><dt>Год выпуска</dt><dd>{selectedCar.year}</dd></div>
-                <div><dt>VIN</dt><dd className="mono">{selectedCar.vin}</dd></div>
-                <div><dt>Пробег</dt><dd>{selectedCar.mileage.toLocaleString('ru-RU')} км</dd></div>
-                <div><dt>Статус</dt><dd>{STATUS_LABELS[selectedCar.status]}</dd></div>
-                <div><dt>Привод</dt><dd>{DRIVETRAIN_LABELS[selectedCar.drivetrain]}</dd></div>
-                <div><dt>Топливо</dt><dd>{FUEL_LABELS[selectedCar.fuelType]}</dd></div>
-                <div>
-                  <dt>Объём двигателя</dt>
-                  <dd>{selectedCar.engineVolume != null ? `${selectedCar.engineVolume} л` : '—'}</dd>
-                </div>
-                <div>
-                  <dt>Мощность</dt>
-                  <dd>{selectedCar.powerHp != null ? `${selectedCar.powerHp} л.с.` : '—'}</dd>
-                </div>
+                {[
+                  ['Тип ТС', TYPE_LABELS[selectedCar.type]],
+                  ['Категория', selectedCar.category],
+                  ['Год выпуска', selectedCar.year],
+                  ['VIN', selectedCar.vin],
+                  ['Пробег', `${selectedCar.mileage.toLocaleString('ru-RU')} км`],
+                  ['Статус', STATUS_LABELS[selectedCar.status]],
+                  ['Привод', DRIVETRAIN_LABELS[selectedCar.drivetrain]],
+                  ['Тип двигателя', FUEL_LABELS[selectedCar.fuelType]],
+                  ['Объём двигателя', selectedCar.engineVolumeCc != null ? `${selectedCar.engineVolumeCc} см³` : null],
+                  ['Мощность', selectedCar.powerHp != null ? `${selectedCar.powerHp} л.с.` : null],
+                  ['Модель двигателя', selectedCar.engineModel],
+                  ['Номер двигателя', selectedCar.engineNumber],
+                  ['Шасси / рама', selectedCar.chassisNumber],
+                  ['Кузов', selectedCar.bodyNumber],
+                  ['Цвет кузова', selectedCar.bodyColor],
+                  ['Максимальная масса', selectedCar.maxMassKg != null ? `${selectedCar.maxMassKg} кг` : null],
+                  ['Масса без нагрузки', selectedCar.curbWeightKg != null ? `${selectedCar.curbWeightKg} кг` : null],
+                  ['Страна-изготовитель', selectedCar.manufactureCountry],
+                  ['Страна вывоза', selectedCar.exportCountry],
+                  ['Экологический класс', selectedCar.euroClass != null ? `Евро-${selectedCar.euroClass}` : null],
+                ].map(([label, value]) => (
+                  <div key={label}><dt>{label}</dt><dd>{value ?? '—'}</dd></div>
+                ))}
               </dl>
             </div>
           )}

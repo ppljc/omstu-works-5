@@ -185,3 +185,46 @@ label input, label select { width: 100%; }
   text-align: right;
   background: #fafbfd;
 }
+
+/* --- Группы полей в форме --- */
+fieldset {
+  border: 1px solid #e3e7ee;
+  border-radius: 10px;
+  margin: 12px 0;
+  padding: 8px 12px 12px;
+}
+
+legend { color: #445; font-size: 0.9em; font-weight: 600; padding: 0 6px; }
+
+/* --- Лайтбокс для просмотра фото --- */
+.photo-item img.clickable { cursor: zoom-in; }
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 14, 22, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  cursor: zoom-out;
+}
+
+.lightbox img {
+  max-width: 92vw;
+  max-height: 90vh;
+  border-radius: 8px;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+  cursor: default;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 20px;
+  right: 24px;
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+}

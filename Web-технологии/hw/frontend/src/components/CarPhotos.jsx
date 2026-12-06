@@ -4,7 +4,16 @@ import { api } from '../api.js';
 export default function CarPhotos({ carId, onChanged, onError }) {
   const [photos, setPhotos] = useState([]);
   const [uploading, setUploading] = useState(false);
+  const [viewing, setViewing] = useState(null); // фото, открытое на весь экран
   const fileInput = useRef(null);
+
+  // Закрытие просмотра по Esc
+  useEffect(() => {
+    if (!viewing) return;
+    const onKey = (e) => { if (e.key === 'Escape') setViewing(null); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [viewing]);
 
   const load = async () => {
     try {
@@ -71,7 +80,13 @@ export default function CarPhotos({ carId, onChanged, onError }) {
         <div className="photo-grid">
           {photos.map((p) => (
             <figure key={p.id} className="photo-item">
-              <img src={`/uploads/${p.fileName}`} alt={`Фото автомобиля ${p.id}`} />
+              <img
+                src={`/uploads/${p.fileName}`}
+                alt={`Фото ТС ${p.id}`}
+                className="clickable"
+                title="Нажми, чтобы посмотреть"
+                onClick={() => setViewing(p)}
+              />
               <figcaption>
                 <button className="danger small" onClick={() => handleDelete(p.id)}>
                   Удалить
@@ -79,6 +94,19 @@ export default function CarPhotos({ carId, onChanged, onError }) {
               </figcaption>
             </figure>
           ))}
+        </div>
+      )}
+
+      {viewing && (
+        <div className="lightbox" onClick={() => setViewing(null)}>
+          <img
+            src={`/uploads/${viewing.fileName}`}
+            alt={`Фото ТС ${viewing.id}`}
+            onClick={(e) => e.stopPropagation()}
+          />
+          <button className="lightbox-close" onClick={() => setViewing(null)} title="Закрыть (Esc)">
+            ✕
+          </button>
         </div>
       )}
     </section>

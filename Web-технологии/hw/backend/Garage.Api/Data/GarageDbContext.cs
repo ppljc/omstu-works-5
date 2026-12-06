@@ -35,6 +35,10 @@ public class GarageDbContext : DbContext
             .Property(c => c.FuelType)
             .HasConversion<string>();
 
+        modelBuilder.Entity<Car>()
+            .Property(c => c.Type)
+            .HasConversion<string>();
+
         modelBuilder.Entity<CarPhoto>()
             .HasOne(p => p.Car)
             .WithMany(c => c.Photos)

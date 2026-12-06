@@ -15,10 +15,22 @@ CREATE TABLE IF NOT EXISTS "Cars" (
     "Mileage"      integer                NOT NULL DEFAULT 0
                  CONSTRAINT "CK_Cars_Mileage" CHECK ("Mileage" >= 0),
     "Status"       character varying(20)  NOT NULL DEFAULT 'OnTheRoad',
+    "Type"         character varying(20)  NOT NULL DEFAULT 'Car',
+    "Category"     character varying(5)   NOT NULL DEFAULT 'B',
     "Drivetrain"   character varying(20)  NOT NULL DEFAULT 'Front',
     "FuelType"     character varying(20)  NOT NULL DEFAULT 'Petrol',
-    "EngineVolume" real                   NULL,
-    "PowerHp"      integer                NULL
+    "EngineVolumeCc" integer              NULL,
+    "PowerHp"      integer                NULL,
+    "EngineModel"  character varying(100) NULL,
+    "EngineNumber" character varying(100) NULL,
+    "ChassisNumber" character varying(100) NULL,
+    "BodyNumber"   character varying(100) NULL,
+    "BodyColor"    character varying(50)  NULL,
+    "MaxMassKg"    integer                NULL,
+    "CurbWeightKg" integer                NULL,
+    "ManufactureCountry" character varying(50) NULL,
+    "ExportCountry" character varying(50) NULL,
+    "EuroClass"    integer                NULL
 );
 
 CREATE UNIQUE INDEX IF NOT EXISTS "IX_Cars_Vin" ON "Cars" ("Vin");

@@ -13,14 +13,17 @@ public class CarsController : ControllerBase
 
     public CarsController(GarageDbContext db) => _db = db;
 
-    // GET /api/cars?status=OnTheRoad&search=audi
+    // GET /api/cars?status=OnTheRoad&type=Motorcycle&search=audi
     [HttpGet]
-    public async Task<IActionResult> GetAll([FromQuery] string? status, [FromQuery] string? search)
+    public async Task<IActionResult> GetAll([FromQuery] string? status, [FromQuery] string? type, [FromQuery] string? search)
     {
         var query = _db.Cars.AsNoTracking().Include(c => c.Photos).AsQueryable();
 
         if (!string.IsNullOrWhiteSpace(status) && Enum.TryParse<CarStatus>(status, true, out var parsedStatus))
             query = query.Where(c => c.Status == parsedStatus);
+
+        if (!string.IsNullOrWhiteSpace(type) && Enum.TryParse<VehicleType>(type, true, out var parsedType))
+            query = query.Where(c => c.Type == parsedType);
 
         if (!string.IsNullOrWhiteSpace(search))
         {
@@ -95,8 +98,20 @@ public class CarsController : ControllerBase
         existing.Status = car.Status;
         existing.Drivetrain = car.Drivetrain;
         existing.FuelType = car.FuelType;
-        existing.EngineVolume = car.EngineVolume;
+        existing.Type = car.Type;
+        existing.Category = car.Category;
+        existing.EngineVolumeCc = car.EngineVolumeCc;
         existing.PowerHp = car.PowerHp;
+        existing.EngineModel = car.EngineModel;
+        existing.EngineNumber = car.EngineNumber;
+        existing.ChassisNumber = car.ChassisNumber;
+        existing.BodyNumber = car.BodyNumber;
+        existing.BodyColor = car.BodyColor;
+        existing.MaxMassKg = car.MaxMassKg;
+        existing.CurbWeightKg = car.CurbWeightKg;
+        existing.ManufactureCountry = car.ManufactureCountry;
+        existing.ExportCountry = car.ExportCountry;
+        existing.EuroClass = car.EuroClass;
 
         await _db.SaveChangesAsync();
         return Ok(existing);

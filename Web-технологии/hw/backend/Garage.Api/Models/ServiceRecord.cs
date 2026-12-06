@@ -1,4 +1,5 @@
 using System.ComponentModel.DataAnnotations;
+using System.Text.Json.Serialization;
 
 namespace Garage.Api.Models;
 
@@ -7,6 +8,7 @@ public class ServiceRecord
     public int Id { get; set; }
 
     public int CarId { get; set; }
+    [JsonIgnore] // Не сериализуем обратную ссылку, иначе цикл: Car → ServiceRecords → Car → …
     public Car? Car { get; set; }
 
     [Required(ErrorMessage = "Тип работы обязателен")]
