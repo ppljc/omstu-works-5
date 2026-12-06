@@ -1,0 +1,147 @@
+// 5
+// Запросы
+// 1. Монеты, выпущенные после 1900 года
+db.coins.find(
+  { coin_year: { $gt: 1900 } },
+  { _id: 0, coin_title: 1, coin_year: 1 }
+)
+// 2. Монеты с тиражом не более 100 000 экземпляров
+db.coins.find(
+  { coin_mintage: { $lte: 100000 } },
+  { _id: 0, coin_title: 1, coin_year: 1, coin_mintage: 1 }
+)
+// 3. Монеты, каталожная цена которых находится в диапазоне 30 000–100 000
+db.coins.find(
+  { coin_catalog_price: { $gte: 30000, $lte: 100000 } },
+  { _id: 0, coin_title: 1, coin_year: 1, coin_catalog_price: 1 }
+)
+// 4. Монеты указанных годов выпуска
+db.coins.find(
+  { coin_year: { $in: [1783, 1897, 1902, 1913] } },
+  { _id: 0, coin_title: 1, coin_year: 1 }
+)
+
+// Запросы к встроенным документам
+// 1. Редкие монеты Санкт-Петербургского монетного двора
+db.coins.find(
+  {
+    "metadata.mint": "Санкт-Петербургский монетный двор",
+    "metadata.rarity": "Редкая"
+  },
+  {
+    _id: 0,
+    coin_title: 1,
+    coin_year: 1,
+    "metadata.rarity": 1,
+    "metadata.mint": 1
+  }
+)
+
+// 2. Монеты, у которых новая цена меньше прежней
+db.coins.find(
+  {
+    $expr: {
+      $lt: [
+        "$metadata.last_price_change.new_price",
+        "$metadata.last_price_change.old_price"
+      ]
+    }
+  },
+  {
+    _id: 0,
+    coin_title: 1,
+    coin_year: 1,
+    "metadata.last_price_change": 1
+  }
+)
+
+// Связанные запросы
+// 1. Монеты Российской империи
+const empire = db.countries.findOne({
+  country_title: "Российская империя"
+})
+
+db.coins.find(
+  { coin_country_id: empire._id },
+  { _id: 0, coin_title: 1, coin_year: 1 }
+)
+// 2. Все экземпляры монеты «Рубль Екатерины II» 1783 года
+const coin = db.coins.findOne({
+  coin_title: "Рубль Екатерины II",
+  coin_year: 1783
+})
+
+db.collections.find(
+  { coin_id: coin._id },
+  {
+    _id: 0,
+    collector_id: 1,
+    collection_quantity: 1,
+    collection_purchase_price: 1,
+    collection_acquisition_date: 1
+  }
+)
+
+// Сортировка
+// По одному полю: сначала самые старые монеты
+db.coins.find(
+  {},
+  { _id: 0, coin_title: 1, coin_year: 1, coin_catalog_price: 1 }
+).sort({ coin_year: 1 })
+// По нескольким полям:
+// название — по возрастанию, год — по убыванию, цена — по убыванию
+db.coins.find(
+  {},
+  { _id: 0, coin_title: 1, coin_year: 1, coin_catalog_price: 1 }
+).sort({
+  coin_title: 1,
+  coin_year: -1,
+  coin_catalog_price: -1
+})
+
+
+// Обновление
+// Обновление одного документа
+db.coins.updateOne(
+  { coin_title: "Рубль Екатерины II", coin_year: 1783 },
+  { $set: { coin_catalog_price: 2200 } }
+)
+// Проверка результата
+db.coins.findOne(
+  { coin_title: "Рубль Екатерины II", coin_year: 1783 },
+  { _id: 0, coin_title: 1, coin_year: 1, coin_catalog_price: 1 }
+)
+// Обновление нескольких документов:
+// добавляем признак исторической монеты всем монетам до 1918 года
+db.coins.updateMany(
+  { coin_year: { $lt: 1918 } },
+  { $set: { is_historical: true } }
+)
+// Проверка
+db.coins.find(
+  { is_historical: true },
+  { _id: 0, coin_title: 1, coin_year: 1, is_historical: 1 }
+)
+
+// Обновление документа
+// Находим исходный документ и сохраняем его идентификатор
+const replaceable = db.coins.findOne({
+  coin_title: "Рубль Александра I",
+  coin_year: 1810
+})
+// Полностью заменяем содержимое документа
+db.coins.replaceOne(
+  { _id: replaceable._id },
+  {
+    coin_title: "Рубль Александра I",
+    coin_country_id: replaceable.coin_country_id,
+    coin_year: 1810,
+    coin_alloy_id: replaceable.coin_alloy_id,
+    coin_mintage: 75000,
+    coin_weight: 20.73,
+    coin_catalog_price: 67000,
+    coin_history: "Серебряный рубль Российской империи периода правления Александра I. Данные обновлены в лабораторной работе № 5."
+  }
+)
+// Проверка результата
+db.coins.findOne({ _id: replaceable._id })

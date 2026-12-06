@@ -1,0 +1,18 @@
+{
+  "name": "numismatics-lab10",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа № 10: интеграция MongoDB с Node.js",
+  "scripts": {
+    "connect": "node connect.js",
+    "create": "node create.js",
+    "read": "node read.js",
+    "update": "node update.js",
+    "delete": "node delete.js",
+    "cursor": "node cursor.js",
+    "aggregate": "node aggregate.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.20.0"
+  }
+}

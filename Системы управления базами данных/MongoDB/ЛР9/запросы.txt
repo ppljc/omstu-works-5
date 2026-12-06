@@ -1,0 +1,79 @@
+// 9
+
+// Обработка монет после 1900 года
+var cursor1 = db.coins.find(
+  { coin_year: { $gte: 1900 } },
+  { coin_title: 1, coin_year: 1 }
+).sort({ coin_year: 1 }).limit(3);
+
+while (cursor1.hasNext()) {
+  printjson(cursor1.next());
+}
+
+// Курсор в массив
+var docs = db.coins.find(
+  {},
+  { _id: 0, coin_title: 1, coin_year: 1 }
+).sort({ coin_year: 1 }).toArray();
+
+print("Первый элемент массива:");
+printjson(docs[0]);
+print("Последний элемент массива:");
+printjson(docs[docs.length - 1]);
+
+// Сортировка и лимит, затем в массив
+printjson(
+  db.coins.find(
+    {},
+    { _id: 0, coin_title: 1, coin_catalog_price: 1 }
+  ).sort({ coin_catalog_price: -1 }).limit(3).toArray()
+);
+
+// Сортируем, пропускаем, лимит и в массив
+printjson(
+  db.coins.find(
+    {},
+    { _id: 0, coin_title: 1, coin_year: 1 }
+  ).sort({ coin_year: 1 }).skip(3).limit(3).toArray()
+);
+
+// Выбор только нужных полей
+printjson(
+  db.coins.find(
+    { coin_year: { $gte: 1900 } },
+    { _id: 0, coin_title: 1, coin_year: 1 }
+  ).sort({ coin_year: 1 }).toArray()
+);
+
+// Обработка для каждого фукнцией
+db.coins.find(
+  { features: "Редкая" },
+  { _id: 0, coin_title: 1, features: 1 }
+).forEach(function(doc) {
+  printjson(doc);
+});
+
+// Запрос до создания индекса
+var beforeStats = db.coins.find(
+  { coin_year: { $gte: 1900 } }
+).explain("executionStats").executionStats;
+
+printjson({
+  stage: beforeStats.executionStages.stage,
+  totalDocsExamined: beforeStats.totalDocsExamined
+});
+
+// Создание индекса и повторение запроса
+db.coins.createIndex({ coin_year: 1 });
+
+var afterStats = db.coins.find(
+  { coin_year: { $gte: 1900 } }
+).explain("executionStats").executionStats;
+
+var plan = afterStats.executionStages;
+
+printjson({
+  stage: plan.stage,
+  indexName: plan.indexName || (plan.inputStage && plan.inputStage.indexName),
+  totalDocsExamined: afterStats.totalDocsExamined
+});

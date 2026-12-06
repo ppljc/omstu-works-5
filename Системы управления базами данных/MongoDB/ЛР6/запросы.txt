@@ -1,0 +1,104 @@
+// 6
+// Исходник
+db.coins.find(
+  { coin_year: 1787 },
+  { _id: 0, coin_title: 1, coin_year: 1, features: 1 }
+)
+
+// Добавить свойство в список
+db.coins.updateOne(
+  { coin_year: 1787 },
+  { $push: { features: "Коллекционная" } }
+)
+// Проверка
+db.coins.find(
+  { coin_year: 1787 },
+  { _id: 0, coin_title: 1, features: 1 }
+)
+
+// Добавить несколько свойств в список
+db.coins.updateOne(
+  { coin_year: 1787 },
+  {
+    $push: {
+      features: { $each: ["Инвестиционная", "Проверенная"] }
+    }
+  }
+)
+// Проверка
+db.coins.find(
+  { coin_year: 1787 },
+  { _id: 0, coin_title: 1, features: 1 }
+)
+
+// Документ в двумя обязательными свойствами
+db.coins.find(
+  { features: { $all: ["Редкая", "Старинная"] } },
+  { _id: 0, coin_title: 1, coin_year: 1, features: 1 }
+)
+
+// До 3х свойств вывод
+db.coins.find(
+  { coin_year: 1787 },
+  {
+    _id: 0,
+    coin_title: 1,
+    features: { $slice: 3 }
+  }
+)
+
+// Числовой массив создаём
+db.coins.updateOne(
+  { coin_year: 1787 },
+  {
+    $push: {
+      condition_history: { $each: [70, 75, 80] }
+    }
+  }
+)
+// Проверка
+db.coins.find(
+  { coin_year: 1787 },
+  { _id: 0, coin_title: 1, condition_history: 1 }
+)
+
+// Обновить элемент в массиве по позиции
+db.coins.updateOne(
+  { coin_year: 1787 },
+  { $inc: { "condition_history.0": 5 } }
+)
+// Проверка
+db.coins.find(
+  { coin_year: 1787 },
+  { _id: 0, coin_title: 1, condition_history: 1 }
+)
+
+// Удалить по позиции
+db.coins.updateOne(
+  { coin_year: 1787 },
+  { $pop: { features: 1 } }
+)
+// Проверка
+db.coins.find(
+  { coin_year: 1787 },
+  { _id: 0, coin_title: 1, features: 1 }
+)
+
+// Удалить элемент по значению
+db.coins.updateOne(
+  { coin_year: 1787 },
+  { $pull: { features: "Инвестиционная" } }
+)
+// Проверка
+db.coins.find(
+  { coin_year: 1787 },
+  {
+    _id: 0,
+    coin_title: 1,
+    coin_year: 1,
+    features: 1,
+    condition_history: 1
+  }
+)
+
+канец

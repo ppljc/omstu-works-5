@@ -1,0 +1,95 @@
+// 7
+// 1. Количество монет, общая и средняя стоимость покупок каждого коллекционера.
+db.collections.aggregate([
+  {
+    $group: {
+      _id: "$collector_id",
+      total_quantity: { $sum: "$collection_quantity" },
+      total_spent: {
+        $sum: { $multiply: ["$collection_quantity", "$collection_purchase_price"] }
+      },
+      avg_purchase_price: { $avg: "$collection_purchase_price" }
+    }
+  },
+  { $sort: { total_spent: -1 } }
+]).toArray()
+
+// 2. Пять последних приобретений начиная с 2024 года с названиями монет.
+db.collections.aggregate([
+  { $match: { collection_acquisition_date: { $gte: ISODate("2024-01-01") } } },
+  {
+    $lookup: {
+      from: "coins",
+      localField: "coin_id",
+      foreignField: "_id",
+      as: "coin"
+    }
+  },
+  { $unwind: "$coin" },
+  {
+    $project: {
+      _id: 0,
+      coin_title: "$coin.coin_title",
+      acquisition_date: "$collection_acquisition_date",
+      quantity: "$collection_quantity",
+      purchase_price: "$collection_purchase_price"
+    }
+  },
+  { $sort: { acquisition_date: -1 } },
+  { $limit: 5 }
+]).toArray()
+
+// 3. Количество монет и средняя каталожная цена по каждому признаку.
+db.coins.aggregate([
+  { $unwind: "$features" },
+  {
+    $group: {
+      _id: "$features",
+      coin_count: { $sum: 1 },
+      avg_catalog_price: { $avg: "$coin_catalog_price" }
+    }
+  },
+  { $sort: { coin_count: -1 } }
+]).toArray()
+
+// 4. Статистика приобретений по годам.
+db.collections.aggregate([
+  {
+    $group: {
+      _id: { $year: "$collection_acquisition_date" },
+      items_count: { $sum: 1 },
+      total_quantity: { $sum: "$collection_quantity" },
+      total_spent: {
+        $sum: { $multiply: ["$collection_quantity", "$collection_purchase_price"] }
+      }
+    }
+  },
+  {
+    $project: {
+      _id: 0,
+      year: "$_id",
+      items_count: 1,
+      total_quantity: 1,
+      total_spent: 1
+    }
+  },
+  { $sort: { year: 1 } }
+]).toArray()
+
+// 5. Сохранение статистики по годам в новую коллекцию acquisition_stats_by_year.
+db.collections.aggregate([
+  {
+    $group: {
+      _id: { $year: "$collection_acquisition_date" },
+      items_count: { $sum: 1 },
+      total_quantity: { $sum: "$collection_quantity" },
+      total_spent: {
+        $sum: { $multiply: ["$collection_quantity", "$collection_purchase_price"] }
+      }
+    }
+  },
+  { $sort: { _id: 1 } },
+  { $out: "acquisition_stats_by_year" }
+])
+// Проверка
+db.acquisition_stats_by_year.find().sort({ _id: 1 }).toArray()
