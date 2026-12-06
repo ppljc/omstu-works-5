@@ -31,3 +31,10 @@ Thumbs.db
 
 # Logs
 *.log
+
+# JavaScript dependencies
+node_modules/
+
+# Office and KiCad temporary files
+~$*
+*.lck
