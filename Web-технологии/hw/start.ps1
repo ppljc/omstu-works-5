@@ -1,6 +1,6 @@
 ﻿# Быстрый запуск проекта «Гараж»
 # Поднимает backend (dotnet run) и frontend (npm run dev) в отдельных окнах,
-# затем открывает браузер на http://localhost:5173.
+# затем открывает браузер на http://127.0.0.1:5173.
 #
 # Запуск:  .\start.ps1   (или двойной клик по start.cmd)
 
@@ -40,9 +40,9 @@ Start-Process powershell -ArgumentList @(
 
 Write-Host ""
 Write-Host "Оба сервера запускаются в отдельных окнах." -ForegroundColor Green
-Write-Host "Браузер откроется через несколько секунд: http://localhost:5173"
+Write-Host "Браузер откроется через несколько секунд: http://127.0.0.1:5173"
 Write-Host ""
 Write-Host "Для остановки: закрой оба окна серверов (или Ctrl+C в каждом)."
 
 Start-Sleep -Seconds 8
-Start-Process "http://localhost:5173"
+Start-Process "http://127.0.0.1:5173"

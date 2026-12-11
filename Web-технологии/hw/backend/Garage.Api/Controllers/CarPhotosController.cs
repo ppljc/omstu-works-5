@@ -74,23 +74,8 @@ public class CarPhotosController : ControllerBase
 
         return CreatedAtAction(nameof(GetByCar), new { carId }, photo);
     }
-}
 
-[ApiController]
-[Route("api/photos")]
-public class PhotoItemsController : ControllerBase
-{
-    private readonly GarageDbContext _db;
-    private readonly IWebHostEnvironment _env;
-
-    public PhotoItemsController(GarageDbContext db, IWebHostEnvironment env)
-    {
-        _db = db;
-        _env = env;
-    }
-
-    // DELETE /api/photos/3 — удаляет запись и файл с диска
-    [HttpDelete("{id:int}")]
+    [HttpDelete("~/api/photos/{id:int}")]
     public async Task<IActionResult> Delete(int id)
     {
         var photo = await _db.CarPhotos.FirstOrDefaultAsync(p => p.Id == id);
@@ -100,7 +85,7 @@ public class PhotoItemsController : ControllerBase
         _db.CarPhotos.Remove(photo);
         await _db.SaveChangesAsync();
 
-        var fullPath = Path.Combine(_env.ContentRootPath, "uploads", photo.FileName);
+        var fullPath = Path.Combine(UploadsPath, photo.FileName);
         if (System.IO.File.Exists(fullPath))
             System.IO.File.Delete(fullPath);
 

@@ -19,4 +19,6 @@ backend/Garage.Api/uploads/
 
 # --- Прочее ---
 .vscode/
+.idea/
+.unslop-anything/
 *.log

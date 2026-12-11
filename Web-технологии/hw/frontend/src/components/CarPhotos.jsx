@@ -80,13 +80,17 @@ export default function CarPhotos({ carId, onChanged, onError }) {
         <div className="photo-grid">
           {photos.map((p) => (
             <figure key={p.id} className="photo-item">
-              <img
-                src={`/uploads/${p.fileName}`}
-                alt={`Фото ТС ${p.id}`}
-                className="clickable"
-                title="Нажми, чтобы посмотреть"
+              <button
+                type="button"
+                className="photo-open"
                 onClick={() => setViewing(p)}
-              />
+                aria-label={`Открыть фото ${p.id}`}
+              >
+                <img
+                  src={`/uploads/${p.fileName}`}
+                  alt={`Фото ТС ${p.id}`}
+                />
+              </button>
               <figcaption>
                 <button className="danger small" onClick={() => handleDelete(p.id)}>
                   Удалить
@@ -98,7 +102,7 @@ export default function CarPhotos({ carId, onChanged, onError }) {
       )}
 
       {viewing && (
-        <div className="lightbox" onClick={() => setViewing(null)}>
+        <div className="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" onClick={() => setViewing(null)}>
           <img
             src={`/uploads/${viewing.fileName}`}
             alt={`Фото ТС ${viewing.id}`}

@@ -56,18 +56,8 @@ public class ServiceRecordsController : ControllerBase
         await _db.SaveChangesAsync();
         return CreatedAtAction(nameof(GetByCar), new { carId }, record);
     }
-}
 
-[ApiController]
-[Route("api/services")]
-public class ServiceRecordItemsController : ControllerBase
-{
-    private readonly GarageDbContext _db;
-
-    public ServiceRecordItemsController(GarageDbContext db) => _db = db;
-
-    // DELETE /api/services/12
-    [HttpDelete("{id:int}")]
+    [HttpDelete("~/api/services/{id:int}")]
     public async Task<IActionResult> Delete(int id)
     {
         var record = await _db.ServiceRecords.FirstOrDefaultAsync(s => s.Id == id);
