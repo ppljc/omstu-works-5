@@ -10,7 +10,8 @@
     "update": "node update.js",
     "delete": "node delete.js",
     "cursor": "node cursor.js",
-    "aggregate": "node aggregate.js"
+    "aggregate": "node aggregate.js",
+    "start": "node server.js"
   },
   "dependencies": {
     "mongodb": "^6.20.0"

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Numismatics — Монеты и документы MongoDB</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-coin">◎</div>
+        <div>
+          <h1>Numismatics</h1>
+          <span>MongoDB Explorer</span>
+        </div>
+      </div>
+      <div class="side-header">
+        <span>Коллекции</span>
+        <button id="reload-cols" class="icon-btn" title="Обновить список">↻</button>
+      </div>
+      <ul id="collection-list" class="collection-list"></ul>
+      <div class="side-footer">База данных: <b>numismatics</b></div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <div>
+          <h2 id="current-title">Выберите коллекцию</h2>
+          <p id="current-subtitle" class="muted">Управление документами, фильтрация и агрегация</p>
+        </div>
+        <div class="tabs">
+          <button class="tab active" data-tab="docs">Документы</button>
+          <button class="tab" data-tab="agg">Агрегация</button>
+        </div>
+      </header>
+
+      <div id="toast" class="toast hidden"></div>
+
+      <section id="panel-docs" class="panel">
+        <div class="toolbar card">
+          <label class="grow">
+            <span class="label">Фильтр (Extended JSON)</span>
+            <input id="filter-input" type="text" value="{}" spellcheck="false">
+          </label>
+          <div class="toolbar-actions">
+            <button id="apply-filter" class="btn">Применить</button>
+            <button id="reset-filter" class="btn btn-ghost">Сброс</button>
+            <button id="add-doc" class="btn btn-primary">+ Добавить документ</button>
+          </div>
+        </div>
+
+        <div class="card table-card">
+          <div class="table-meta">
+            <span id="docs-info">Найдено: 0</span>
+            <div class="pager">
+              <button id="prev-page" class="icon-btn">←</button>
+              <span id="page-num">Стр. 1</span>
+              <button id="next-page" class="icon-btn">→</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table id="docs-table"></table>
+          </div>
+        </div>
+      </section>
+
+      <section id="panel-agg" class="panel hidden">
+        <div class="card">
+          <div class="agg-head">
+            <label class="grow">
+              <span class="label">Конвейер агрегации ($match, $group, $sort, …)</span>
+            </label>
+            <div class="presets">
+              <button class="chip" data-preset="count">Количество</button>
+              <button class="chip" data-preset="group">Группировка по полю</button>
+              <button class="chip" data-preset="sample">5 случайных</button>
+            </div>
+          </div>
+          <textarea id="pipeline-input" rows="7" spellcheck="false">[
+  { "$match": {} },
+  { "$limit": 5 }
+]</textarea>
+          <div class="agg-actions">
+            <button id="run-agg" class="btn btn-primary">Выполнить конвейер</button>
+          </div>
+        </div>
+        <div class="card table-card">
+          <div class="table-meta"><span>Результат агрегации</span></div>
+          <div class="table-wrap">
+            <table id="agg-table"></table>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modal" class="modal-backdrop hidden">
+    <div class="modal card">
+      <div class="modal-head">
+        <h3 id="modal-title">Новый документ</h3>
+        <button id="close-modal" class="icon-btn">✕</button>
+      </div>
+      <p class="muted small">Формат Extended JSON — поддерживаются {"$oid": "..."} и {"$date": "..."}</p>
+      <textarea id="editor-input" rows="18" spellcheck="false"></textarea>
+      <div class="modal-actions">
+        <button id="cancel-modal" class="btn btn-ghost">Отмена</button>
+        <button id="save-modal" class="btn btn-primary">Сохранить</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
