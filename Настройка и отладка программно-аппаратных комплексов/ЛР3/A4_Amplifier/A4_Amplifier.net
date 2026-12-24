@@ -1,0 +1,1939 @@
+(export
+	(version "E")
+	(design
+		(source "C:\\Users\\ppljc\\omstu-works-5\\Настройка и отладка программно-аппаратных комплексов\\ЛР3\\A4_Amplifier\\A4_Amplifier.kicad_sch")
+		(date "2026-12-06T13:34:58")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "A4 Amplifier")
+				(company "OmSTU")
+				(rev "1")
+				(date "2026-12-06")
+				(source "A4_Amplifier.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "KM-5b 1200 pF")
+			(footprint "A4_Footprints:C_Radial_P5.00mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:C_Radial_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "C")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "68e0a0f2-e8c2-4e5c-be1d-fcb733ee6d61")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "KM-5b 1200 pF")
+			(footprint "A4_Footprints:C_Radial_P5.00mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:C_Radial_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "C")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "a4d307f0-4a8e-4882-9890-b660092ded83")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "KM-5b 1200 pF")
+			(footprint "A4_Footprints:C_Radial_P5.00mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:C_Radial_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "C")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "d08bbe9a-624a-44e2-a430-50805781e9d8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "KM-5b 1200 pF")
+			(footprint "A4_Footprints:C_Radial_P5.00mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:C_Radial_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "C")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9973cf25-0edf-4ee3-932c-7f90334d8dc5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "KM-5b 270 pF")
+			(footprint "A4_Footprints:C_Radial_P5.00mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:C_Radial_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "C")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b013ebdf-c86e-4278-a50a-eb6d3e52b0ca")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "K553UD2")
+			(footprint "A4_Footprints:TO-99-12_K553UD2")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:TO-99-12_K553UD2")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "K553UD2")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fc4ceffd-1a8f-4147-8634-f90e9f243baa")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "SP5-5 68 Ohm")
+			(footprint "A4_Footprints:Trimmer_SP5_5")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:Trimmer_SP5_5")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "R_TRIM")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4acf2071-bc10-4dfc-a36a-0894bfccd9ba")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "510 Ohm")
+			(footprint "A4_Footprints:R_Axial_P10.16mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:R_Axial_P10.16mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "R")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ffc196a4-3bf3-413c-b74a-d967bf09b180")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10 kOhm")
+			(footprint "A4_Footprints:R_Axial_P10.16mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:R_Axial_P10.16mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "R")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7cd97327-eeb1-43af-9563-f00731c43717")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "10 kOhm")
+			(footprint "A4_Footprints:R_Axial_P10.16mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:R_Axial_P10.16mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "R")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "07139c9a-8dc0-4d92-b344-4c5cbf981451")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "510 Ohm")
+			(footprint "A4_Footprints:R_Axial_P10.16mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:R_Axial_P10.16mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "R")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "ad148f10-26a9-4f9e-9a4d-dde56ccc384f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "SP5-14 10 kOhm")
+			(footprint "A4_Footprints:Trimmer_SP5_14")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:Trimmer_SP5_14")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "R_TRIM")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "6592da6a-dd29-485e-828c-5dda6c36532c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "510 Ohm")
+			(footprint "A4_Footprints:R_Axial_P10.16mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:R_Axial_P10.16mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "R")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4cc48f6d-91f7-4eaa-a923-fc3a6e508f6b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "10 kOhm")
+			(footprint "A4_Footprints:R_Axial_P10.16mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:R_Axial_P10.16mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "R")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "9ed3045d-c83b-4fed-a607-f1a7dfed0ddb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "VD1")
+			(value "KD521A")
+			(footprint "A4_Footprints:D_Axial_P10.16mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:D_Axial_P10.16mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "D")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "fc70ba4f-13be-4b2a-bdf7-4d2537c26c52")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "K")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "VD2")
+			(value "KD521A")
+			(footprint "A4_Footprints:D_Axial_P10.16mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:D_Axial_P10.16mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "D")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "215088c2-0117-43b9-9722-4fe8ab38af4a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "K")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "VD3")
+			(value "D818D")
+			(footprint "A4_Footprints:D_Axial_P10.16mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:D_Axial_P10.16mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "D")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "44c14a8a-2c77-4c8c-a40d-bb16116b2cbd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "K")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "VD4")
+			(value "KD521A")
+			(footprint "A4_Footprints:D_Axial_P10.16mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:D_Axial_P10.16mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "D")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f58d8500-bcfb-47df-a82a-cc3dfe4e72f4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "K")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "VD5")
+			(value "KD521A")
+			(footprint "A4_Footprints:D_Axial_P10.16mm")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:D_Axial_P10.16mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "D")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "2dd4844f-f4b8-4462-9b22-a2c300707a4a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "A")
+						)
+						(pin
+							(num "K")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "VT1")
+			(value "KT503G")
+			(footprint "A4_Footprints:TO-92_KT503G")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:TO-92_KT503G")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "ZT")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "8839ff1e-acb9-4d39-8e36-40c94b26dee3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "B")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "VT2")
+			(value "KT503G")
+			(footprint "A4_Footprints:TO-92_KT503G")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:TO-92_KT503G")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "ZT2")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "11520959-e3b1-46cf-a93e-39bc586d765c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "B")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "VT3")
+			(value "KT503G")
+			(footprint "A4_Footprints:TO-92_KT503G")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:TO-92_KT503G")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "ZT")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "faec9e00-3ec9-49a5-adfd-94dcba05153b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "B")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "X1")
+			(value "SNP59-20")
+			(footprint "A4_Footprints:SNP59-20_Used08")
+			(description "Variant A4")
+			(fields
+				(field
+					(name "Footprint") "A4_Footprints:SNP59-20_Used08")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4")
+			)
+			(libsource
+				(lib "A4_Symbols")
+				(part "X1")
+				(description "Variant A4 component")
+			)
+			(property
+				(name "Sheetname")
+				(value "A4_Amplifier")
+			)
+			(property
+				(name "Sheetfile")
+				(value "A4_Amplifier.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b622f99f-8a20-4c95-90d6-be1763a61690")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "29C")
+						)
+						(pin
+							(num "13C")
+						)
+						(pin
+							(num "26C")
+						)
+						(pin
+							(num "2C")
+						)
+						(pin
+							(num "32C")
+						)
+						(pin
+							(num "31C")
+						)
+						(pin
+							(num "4C")
+						)
+						(pin
+							(num "27C")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "A4_Symbols")
+			(part "C")
+			(description "Variant A4 component")
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "KM-5b")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4 component")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "A4_Symbols")
+			(part "D")
+			(description "Variant A4 component")
+			(fields
+				(field
+					(name "Reference") "VD")
+				(field
+					(name "Value") "KD521A")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4 component")
+			)
+			(pins
+				(pin
+					(num "A")
+					(name "A")
+					(type "passive")
+				)
+				(pin
+					(num "K")
+					(name "K")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "A4_Symbols")
+			(part "K553UD2")
+			(description "Variant A4 component")
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "K553UD2")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4 component")
+			)
+			(pins
+				(pin
+					(num "3")
+					(name "-U")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "IN-")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "IN+")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "OFFSET")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "OUT")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "+U")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "FC")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "A4_Symbols")
+			(part "R")
+			(description "Variant A4 component")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "MLT-0.125")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4 component")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "A4_Symbols")
+			(part "R_TRIM")
+			(description "Variant A4 component")
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "SP5")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4 component")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "wiper")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "A4_Symbols")
+			(part "X1")
+			(description "Variant A4 component")
+			(fields
+				(field
+					(name "Reference") "X")
+				(field
+					(name "Value") "SNP59-20")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4 component")
+			)
+			(pins
+				(pin
+					(num "2C")
+					(name "2C")
+					(type "passive")
+				)
+				(pin
+					(num "4C")
+					(name "4C")
+					(type "passive")
+				)
+				(pin
+					(num "13C")
+					(name "13C")
+					(type "passive")
+				)
+				(pin
+					(num "26C")
+					(name "26C")
+					(type "passive")
+				)
+				(pin
+					(num "27C")
+					(name "27C")
+					(type "passive")
+				)
+				(pin
+					(num "29C")
+					(name "29C")
+					(type "passive")
+				)
+				(pin
+					(num "31C")
+					(name "31C")
+					(type "passive")
+				)
+				(pin
+					(num "32C")
+					(name "32C")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "A4_Symbols")
+			(part "ZT")
+			(description "Variant A4 component")
+			(fields
+				(field
+					(name "Reference") "VT")
+				(field
+					(name "Value") "KT503G")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4 component")
+			)
+			(pins
+				(pin
+					(num "3")
+					(name "E")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "C")
+					(type "passive")
+				)
+				(pin
+					(num "B")
+					(name "B")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "A4_Symbols")
+			(part "ZT2")
+			(description "Variant A4 component")
+			(fields
+				(field
+					(name "Reference") "VT")
+				(field
+					(name "Value") "KT503G")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Variant A4 component")
+			)
+			(pins
+				(pin
+					(num "3")
+					(name "C")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "E")
+					(type "passive")
+				)
+				(pin
+					(num "B")
+					(name "B")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "A4_Symbols")
+			(uri "${KIPRJMOD}/A4_Symbols.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/D1_OUT")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "10")
+				(pinfunction "OUT_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "12")
+				(pinfunction "FC_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "/N2C")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "11")
+				(pinfunction "+U_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "X1")
+				(pin "2C")
+				(pinfunction "2C_2C")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/N4C")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "3")
+				(pinfunction "wiper_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "VD3")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "X1")
+				(pin "4C")
+				(pinfunction "4C_4C")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/N13C")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "VD4")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "X1")
+				(pin "13C")
+				(pinfunction "13C_13C")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/N26C")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "VT1")
+				(pin "6")
+				(pinfunction "C_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "VT1")
+				(pin "B")
+				(pinfunction "B_B")
+				(pintype "passive")
+			)
+			(node
+				(ref "VT2")
+				(pin "6")
+				(pinfunction "E_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "VT2")
+				(pin "B")
+				(pinfunction "B_B")
+				(pintype "passive")
+			)
+			(node
+				(ref "X1")
+				(pin "26C")
+				(pinfunction "26C_26C")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/N27C")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "5")
+				(pinfunction "IN+_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "X1")
+				(pin "27C")
+				(pinfunction "27C_27C")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/N29C")
+			(class "Default")
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "X1")
+				(pin "29C")
+				(pinfunction "29C_29C")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/N31C")
+			(class "Default")
+			(node
+				(ref "VD1")
+				(pin "K")
+				(pinfunction "K_K")
+				(pintype "passive")
+			)
+			(node
+				(ref "X1")
+				(pin "31C")
+				(pinfunction "31C_31C")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/N32C")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "3")
+				(pinfunction "-U_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "6")
+				(pinfunction "OFFSET_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "X1")
+				(pin "32C")
+				(pinfunction "32C_32C")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/OUT1")
+			(class "Default")
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "VD5")
+				(pin "K")
+				(pinfunction "K_K")
+				(pintype "passive")
+			)
+			(node
+				(ref "VT3")
+				(pin "6")
+				(pinfunction "C_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "/R1_WIPER")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "4")
+				(pinfunction "IN-_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "3")
+				(pinfunction "wiper_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "/R2_C4")
+			(class "Default")
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "/R6_WIPER")
+			(class "Default")
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "/VD1_VD2")
+			(class "Default")
+			(node
+				(ref "VD1")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "VD2")
+				(pin "K")
+				(pinfunction "K_K")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "/VD4_VD5")
+			(class "Default")
+			(node
+				(ref "VD4")
+				(pin "K")
+				(pinfunction "K_K")
+				(pintype "passive")
+			)
+			(node
+				(ref "VD5")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "/VT1_E")
+			(class "Default")
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "VT1")
+				(pin "3")
+				(pinfunction "E_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "/VT2_C")
+			(class "Default")
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "VD2")
+				(pin "A")
+				(pinfunction "A_A")
+				(pintype "passive")
+			)
+			(node
+				(ref "VT2")
+				(pin "3")
+				(pinfunction "C_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "/VT3_B")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "VT3")
+				(pin "B")
+				(pinfunction "B_B")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "/VT3_E")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "VD3")
+				(pin "K")
+				(pinfunction "K_K")
+				(pintype "passive")
+			)
+			(node
+				(ref "VT3")
+				(pin "3")
+				(pinfunction "E_3")
+				(pintype "passive")
+			)
+		)
+	)
+)

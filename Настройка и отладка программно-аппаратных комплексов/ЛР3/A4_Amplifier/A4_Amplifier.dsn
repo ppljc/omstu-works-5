@@ -1,0 +1,237 @@
+(pcb "C:\Users\ppljc\omstu-works-5\Настройка и отладка программно-аппаратных комплексов\ЛР3\A4_Amplifier\A4_Amplifier.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.8")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (boundary
+      (path pcb 0  140000 -110000  0 -110000  0 0  140000 0  140000 -110000)
+    )
+    (rule
+      (width 200)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component "SNP59-20_Used08"
+      (place X1 12000 -45000 front 0 (PN "SNP59-20"))
+    )
+    (component R_Axial_P10.16mm
+      (place R8 110000 -84000 front 0 (PN "10 kOhm"))
+      (place R7 103000 -43000 front 90 (PN "510 Ohm"))
+      (place R5 86000 -72000 front 0 (PN "510 Ohm"))
+      (place R4 100000 -15000 front 90 (PN "10 kOhm"))
+      (place R3 72000 -43000 front 0 (PN "10 kOhm"))
+      (place R2 75000 -15000 front 0 (PN "510 Ohm"))
+    )
+    (component D_Axial_P10.16mm
+      (place VD5 115000 -38000 front 90 (PN KD521A))
+      (place VD4 115000 -18000 front 90 (PN KD521A))
+      (place VD3 112000 -64000 front 90 (PN D818D))
+      (place VD2 48000 -82000 front 0 (PN KD521A))
+      (place VD1 25000 -77000 front 0 (PN KD521A))
+    )
+    (component "TO-92_KT503G"
+      (place VT3 100000 -56000 front 0 (PN KT503G))
+      (place VT2 66000 -65000 front 0 (PN KT503G))
+      (place VT1 82000 -52000 front 0 (PN KT503G))
+    )
+    (component Trimmer_SP5_14
+      (place R6 100000 -76000 front 0 (PN "SP5-14 10 kOhm"))
+      (place R1 28000 -25000 front 0 (PN "SP5-5 68 Ohm"))
+    )
+    (component C_Radial_P5.00mm
+      (place C5 105000 -27000 front 90 (PN "KM-5b 270 pF"))
+      (place C3 60000 -38000 front 0 (PN "KM-5b 1200 pF"))
+      (place C4 90000 -20000 front 0 (PN "KM-5b 1200 pF"))
+      (place C2 60000 -20000 front 0 (PN "KM-5b 1200 pF"))
+      (place C1 40000 -67000 front 0 (PN "KM-5b 1200 pF"))
+    )
+    (component "TO-99-12_K553UD2"
+      (place D1 47000 -42000 front 0 (PN K553UD2))
+    )
+  )
+  (library
+    (image "SNP59-20_Used08"
+      (outline (path signal 200  -2500 11000  2500 11000))
+      (outline (path signal 200  2500 11000  2500 -11000))
+      (outline (path signal 200  2500 -11000  -2500 -11000))
+      (outline (path signal 200  -2500 -11000  -2500 11000))
+      (pin Rect[A]Pad_2000.000000x2000.000000_um 29C 0 8890)
+      (pin Round[A]Pad_2000.000000_um 13C 0 6350)
+      (pin Round[A]Pad_2000.000000_um 26C 0 3810)
+      (pin Round[A]Pad_2000.000000_um 2C 0 1270)
+      (pin Round[A]Pad_2000.000000_um 32C 0 -1270)
+      (pin Round[A]Pad_2000.000000_um 31C 0 -3810)
+      (pin Round[A]Pad_2000.000000_um 4C 0 -6350)
+      (pin Round[A]Pad_2000.000000_um 27C 0 -8890)
+    )
+    (image R_Axial_P10.16mm
+      (outline (path signal 200  -6000 1500  6000 1500))
+      (outline (path signal 200  6000 1500  6000 -1500))
+      (outline (path signal 200  6000 -1500  -6000 -1500))
+      (outline (path signal 200  -6000 -1500  -6000 1500))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 -5080 0)
+      (pin Round[A]Pad_1600.000000_um 2 5080 0)
+    )
+    (image D_Axial_P10.16mm
+      (outline (path signal 200  -6000 1500  6000 1500))
+      (outline (path signal 200  6000 1500  6000 -1500))
+      (outline (path signal 200  6000 -1500  -6000 -1500))
+      (outline (path signal 200  -6000 -1500  -6000 1500))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um A -5080 0)
+      (pin Round[A]Pad_1600.000000_um K 5080 0)
+    )
+    (image "TO-92_KT503G"
+      (outline (path signal 200  -3500 2000  3500 2000))
+      (outline (path signal 200  3500 2000  3500 -2000))
+      (outline (path signal 200  3500 -2000  -3500 -2000))
+      (outline (path signal 200  -3500 -2000  -3500 2000))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um B -2540 0)
+      (pin Round[A]Pad_1600.000000_um 6 0 0)
+      (pin Round[A]Pad_1600.000000_um 3 2540 0)
+    )
+    (image Trimmer_SP5_14
+      (outline (path signal 200  -3500 3500  3500 3500))
+      (outline (path signal 200  3500 3500  3500 -3500))
+      (outline (path signal 200  3500 -3500  -3500 -3500))
+      (outline (path signal 200  -3500 -3500  -3500 3500))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 -2540 0)
+      (pin Round[A]Pad_1600.000000_um 2 2540 0)
+      (pin Round[A]Pad_1600.000000_um 3 0 -2540)
+    )
+    (image C_Radial_P5.00mm
+      (outline (path signal 200  -3500 2000  3500 2000))
+      (outline (path signal 200  3500 2000  3500 -2000))
+      (outline (path signal 200  3500 -2000  -3500 -2000))
+      (outline (path signal 200  -3500 -2000  -3500 2000))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 -2500 0)
+      (pin Round[A]Pad_1600.000000_um 2 2500 0)
+    )
+    (image "TO-99-12_K553UD2"
+      (outline (path signal 200  -8500 8500  8500 8500))
+      (outline (path signal 200  8500 8500  8500 -8500))
+      (outline (path signal 200  8500 -8500  -8500 -8500))
+      (outline (path signal 200  -8500 -8500  -8500 8500))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 0 7500)
+      (pin Round[A]Pad_1600.000000_um 2 3750 6495.2)
+      (pin Round[A]Pad_1600.000000_um 3 6495.2 3750)
+      (pin Round[A]Pad_1600.000000_um 4 7500 0)
+      (pin Round[A]Pad_1600.000000_um 5 6495.2 -3750)
+      (pin Round[A]Pad_1600.000000_um 6 3750 -6495.2)
+      (pin Round[A]Pad_1600.000000_um 7 0 -7500)
+      (pin Round[A]Pad_1600.000000_um 8 -3750 -6495.2)
+      (pin Round[A]Pad_1600.000000_um 9 -6495.2 -3750)
+      (pin Round[A]Pad_1600.000000_um 10 -7500 0)
+      (pin Round[A]Pad_1600.000000_um 11 -6495.2 3750)
+      (pin Round[A]Pad_1600.000000_um 12 -3750 6495.2)
+    )
+    (padstack Round[A]Pad_1600.000000_um
+      (shape (circle F.Cu 1600))
+      (shape (circle B.Cu 1600))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2000.000000_um
+      (shape (circle F.Cu 2000))
+      (shape (circle B.Cu 2000))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_2000.000000x2000.000000_um
+      (shape (rect F.Cu -1000 -1000 1000 1000))
+      (shape (rect B.Cu -1000 -1000 1000 1000))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1600.000000x1600.000000_um
+      (shape (rect F.Cu -800 -800 800 800))
+      (shape (rect B.Cu -800 -800 800 800))
+      (attach off)
+    )
+    (padstack "Via[0-1]_600:300_um"
+      (shape (circle F.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net N27C
+      (pins X1-27C D1-5 R1-1)
+    )
+    (net N32C
+      (pins X1-32C C1-1 D1-3 D1-6 R1-2)
+    )
+    (net R1_WIPER
+      (pins D1-4 R1-3)
+    )
+    (net D1_OUT
+      (pins R3-1 C3-1 R2-1 C2-1 C1-2 D1-10 D1-12)
+    )
+    (net N2C
+      (pins X1-2C D1-11)
+    )
+    (net N26C
+      (pins X1-26C VT2-B VT2-6 VT1-B VT1-6 R4-2 R3-2 C3-2 C4-2 C2-2)
+    )
+    (net R2_C4
+      (pins C4-1 R2-2)
+    )
+    (net N29C
+      (pins X1-29C C5-1 R4-1)
+    )
+    (net VT1_E
+      (pins R5-1 VT1-3)
+    )
+    (net R6_WIPER
+      (pins R6-2 R5-2)
+    )
+    (net VT2_C
+      (pins VD2-A C5-2 VT2-3)
+    )
+    (net VD1_VD2
+      (pins VD2-K VD1-A)
+    )
+    (net N31C
+      (pins X1-31C VD1-K)
+    )
+    (net VT3_E
+      (pins VT3-3 VD3-K R6-1)
+    )
+    (net N4C
+      (pins X1-4C R8-2 VD3-A R6-3)
+    )
+    (net N13C
+      (pins X1-13C VD4-A R7-1)
+    )
+    (net VT3_B
+      (pins VT3-B R7-2)
+    )
+    (net OUT1
+      (pins R8-1 VD5-K VT3-6)
+    )
+    (net VD4_VD5
+      (pins VD5-A VD4-K)
+    )
+    (class kicad_default D1_OUT N13C N26C N27C N29C N2C N31C N32C N4C OUT1
+      R1_WIPER R2_C4 R6_WIPER VD1_VD2 VD4_VD5 VT1_E VT2_C VT3_B VT3_E
+      (circuit
+        (use_via "Via[0-1]_600:300_um")
+      )
+      (rule
+        (width 200)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)

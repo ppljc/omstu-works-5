@@ -1,0 +1,111 @@
+(footprint "D_Axial_P10.16mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Custom footprint for A4")
+	(property "Reference" "VD"
+		(at 0 -2.5 0)
+		(layer "F.SilkS")
+		(uuid "b4e1b43d-d6dd-4953-8e13-904af891d307")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Diode"
+		(at 0 2.5 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "88280187-26fa-4f6f-b82b-952c60385254")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "39505120-f5bc-4c0a-830e-719eb8cc762f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4d5e1251-058e-490a-9feb-f735b7503db1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6 -1.5)
+		(end 6 -1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5ade1cdd-5d0f-41ef-896e-1d03c6d2f9ce")
+	)
+	(fp_line
+		(start -6 1.5)
+		(end -6 -1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "90852358-6c21-4b41-9e95-d548a834451a")
+	)
+	(fp_line
+		(start 6 -1.5)
+		(end 6 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7f82e353-d1af-42b0-9f5d-f8883841806a")
+	)
+	(fp_line
+		(start 6 1.5)
+		(end -6 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e9641e7f-326d-4f81-a2e4-34822efa0d67")
+	)
+	(pad "A" thru_hole rect
+		(at -5.08 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "da21a0e9-3d97-4fcb-bd5d-336079b7e49b")
+	)
+	(pad "K" thru_hole circle
+		(at 5.08 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "0c48bbda-e2e2-440f-af1d-654dc66d38d5")
+	)
+	(embedded_fonts no)
+)

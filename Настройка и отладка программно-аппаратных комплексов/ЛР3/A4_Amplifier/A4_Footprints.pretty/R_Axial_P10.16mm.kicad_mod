@@ -1,0 +1,111 @@
+(footprint "R_Axial_P10.16mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Custom footprint for A4")
+	(property "Reference" "R"
+		(at 0 -2.5 0)
+		(layer "F.SilkS")
+		(uuid "ceda07da-43e5-4a7b-8b72-e438a9d9d13f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MLT-0.125"
+		(at 0 2.5 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "c2d4238c-48fc-4f05-920d-30d3a166c513")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9a47b412-68a3-4458-a9ab-e81d72ae9052")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "968e02fb-17d6-4561-84fb-a76b696c96fa")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -6 -1.5)
+		(end 6 -1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9cb64fb-7a51-4989-acf8-dcd4f6216902")
+	)
+	(fp_line
+		(start -6 1.5)
+		(end -6 -1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7cd8a319-492e-4418-90c5-34642d34772d")
+	)
+	(fp_line
+		(start 6 -1.5)
+		(end 6 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "72e87ff4-e17c-43d5-a1a3-b93c3bfa7f2a")
+	)
+	(fp_line
+		(start 6 1.5)
+		(end -6 1.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6f9437eb-d8cc-4cd5-8915-56cdfe82c537")
+	)
+	(pad "1" thru_hole rect
+		(at -5.08 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e103d98b-29d1-4cc0-83d5-b801393a113f")
+	)
+	(pad "2" thru_hole circle
+		(at 5.08 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e5c65e45-7651-4567-b378-9185226a91a9")
+	)
+	(embedded_fonts no)
+)

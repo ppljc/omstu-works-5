@@ -1,0 +1,16 @@
+{
+  "appearance": {
+    "show_scrollbars": true,
+    "use_custom_cursors": false
+  },
+  "graphics": {
+    "antialiasing_mode": 0,
+    "canvas_type": 2
+  },
+  "meta": {
+    "version": 6
+  },
+  "session": {
+    "remember_open_files": false
+  }
+}

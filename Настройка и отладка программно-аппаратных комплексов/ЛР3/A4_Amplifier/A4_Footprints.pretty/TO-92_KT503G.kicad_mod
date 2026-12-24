@@ -1,0 +1,119 @@
+(footprint "TO-92_KT503G"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Custom footprint for A4")
+	(property "Reference" "VT"
+		(at 0 -3 0)
+		(layer "F.SilkS")
+		(uuid "808dd176-672a-4a17-a198-7f458de212a7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "KT503G"
+		(at 0 3 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6fcd539a-7737-43e5-b0f9-a4dc7c0b58c8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32365b31-3f38-4819-bdb1-24f4d0a506e0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f2bb41ba-ddde-4ee8-a7d0-93a651537b8f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.5 -2)
+		(end 3.5 -2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6ffeb59d-6f31-47db-8e3b-219066700cb6")
+	)
+	(fp_line
+		(start -3.5 2)
+		(end -3.5 -2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fb72bf30-6f8f-4730-9ddd-c4aa0c30e0cb")
+	)
+	(fp_line
+		(start 3.5 -2)
+		(end 3.5 2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "69abfa3b-2033-437e-9c95-8e7ccaf3bf0c")
+	)
+	(fp_line
+		(start 3.5 2)
+		(end -3.5 2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "13e0fd5b-8647-4934-b5a9-580f02d64c0c")
+	)
+	(pad "3" thru_hole circle
+		(at 2.54 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "72298f9a-5a41-410b-8a17-beffc487c939")
+	)
+	(pad "6" thru_hole circle
+		(at 0 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "a7b11b52-1259-4d76-8909-f2172a53ab2b")
+	)
+	(pad "B" thru_hole rect
+		(at -2.54 0)
+		(size 1.6 1.6)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f7051a48-3cf3-4560-8bb1-14d947a880b3")
+	)
+	(embedded_fonts no)
+)
